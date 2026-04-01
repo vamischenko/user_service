@@ -1,0 +1,6 @@
+[allowlist]
+description = "Allowlist for false positives"
+paths = [
+  '''package-lock\.json'''
+]
+
