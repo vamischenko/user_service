@@ -52,7 +52,7 @@
     "prettier": "^3.6.2",
     "supertest": "^7.1.4",
     "testcontainers": "^10.13.1",
-    "@testcontainers/postgresql": "^10.13.1",
+    "@testcontainers/postgresql": "^11.13.0",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
